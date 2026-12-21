@@ -1,0 +1,24 @@
+vllm-ml5-fitq — Mistral 5 (NemoChonk) vLLM SM80 & FITQ 1.0 (t3) Runtime Patches
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-Party Attributions
+------------------------
+- vLLM (https://github.com/vllm-project/vllm)
+  Licensed under the Apache License, Version 2.0.
+
+- Mistral5-NemoChonk-Preview (https://github.com/mistral/Mistral5-NemoChonk-Preview)
+  vLLM fork maintained by Mistral AI, licensed under the Apache License, Version 2.0.
+  This repository applies anchored patches at build/install time without redistributing
+  upstream vLLM source trees.
+
+- FITQ — Fewest-Instruction Trellis Quantization (https://github.com/Morrowmake/fitq)
+  Copyright 2026 Morrowmake.
+  Format codebooks, quantization methods, and reference decoder software are licensed
+  under the Apache License, Version 2.0 (FORMAT.md and test vectors under CC BY 4.0).
+  Upstream FITQ CUDA contributions incorporate Apache-2.0 work adapted from mattbelli
+  (https://github.com/mattbelli/ds41-flash-3x80gb).
+  Note: The optional native CUDA extension `_fitq_C.so` and upstream `fitq_csrc/`
+  sources are NOT bundled in this repository; users supply or build `_fitq_C.so`
+  separately from an appropriately licensed `fitq_csrc` source tree using
+  `scripts/patch_fitq_csrc_relu2.py`.
