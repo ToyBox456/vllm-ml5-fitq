@@ -10,6 +10,7 @@ Idempotent **Mistral 5 (`NemoChonk`) vLLM SM80 patches**, **FITQ 1.0 (`t3`, 3.0 
 
 - **Abliterated Flash-422B FITQ-t3:** [`Modcall/NemoChonk-Flash-422B-A24B-Preview-abliterated-FITQ-t3`](https://huggingface.co/Modcall/NemoChonk-Flash-422B-A24B-Preview-abliterated-FITQ-t3)
 - **Stock Flash-422B FITQ-t3:** [`Modcall/NemoChonk-Flash-422B-A24B-Preview-FITQ-t3`](https://huggingface.co/Modcall/NemoChonk-Flash-422B-A24B-Preview-FITQ-t3)
+- **Stock Nano-95B FITQ-t3:** [`Modcall/NemoChonk-Nano-95B-A7B-Preview-FITQ-t3`](https://huggingface.co/Modcall/NemoChonk-Nano-95B-A7B-Preview-FITQ-t3)
 
 ---
 
